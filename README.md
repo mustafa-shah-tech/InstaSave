@@ -1,6 +1,6 @@
 # 🎬 InstaSave
 
-A sleek, premium, and lightning-fast local video downloader web application. Built with a stunning dark-mode glassmorphism interface, InstaSave allows you to download videos from over 1,000+ supported websites directly to your computer.
+A local Flask application with a dark interface and download progress, using yt-dlp and optional FFmpeg to save supported media on your computer. Supported sites vary with upstream changes. Only download media you have permission to save.
 
 ---
 
@@ -69,4 +69,4 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📝 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+The existing documentation identifies MIT as the intended license, but a standalone license file was not confirmed. Contact the maintainer before redistribution.
